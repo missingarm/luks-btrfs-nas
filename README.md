@@ -21,7 +21,7 @@ Encrypting a home server's disks is easy. Living with it is the hard part:
 ## Usage
 
 ```bash
-git clone https://github.com/Alh1nai/luks-btrfs-nas && cd luks-btrfs-nas
+git clone https://github.com/missingarm/luks-btrfs-nas && cd luks-btrfs-nas
 # First time: follow SETUP.md to encrypt disks and create the pool
 sudo cp nas.conf.example /etc/nas.conf && sudo chmod 600 /etc/nas.conf
 sudo install -m 750 unlock-nas.sh /usr/local/sbin/unlock-nas.sh
@@ -58,7 +58,11 @@ Stack is up.
 | Disks sold or RMA'd without wiping | Evil-maid tampering with the boot disk (the root fs is not encrypted) |
 | Silent bit-rot (btrfs checksums + scrub) | Losing a disk with `-d single` (use `-d raid1` for redundancy) |
 
-Used in [homelab](https://github.com/Alh1nai/homelab).
+Used in [homelab](https://github.com/missingarm/homelab).
+
+## Credits
+
+Maintained by [@missingarm](https://github.com/missingarm), with contributions from [@Alh1nai](https://github.com/Alh1nai). Part of the [homelab](https://github.com/missingarm/homelab).
 
 ## License
 
