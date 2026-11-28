@@ -1,0 +1,11 @@
+# Copy to /etc/nas.conf (root:root, 0600).
+# LUKS partition UUIDs, from: sudo blkid -t TYPE=crypto_LUKS -s UUID -o value
+NAS_LUKS_UUIDS=(
+  "11111111-aaaa-bbbb-cccc-000000000001"
+  "11111111-aaaa-bbbb-cccc-000000000002"
+)
+NAS_MOUNT=/srv/nas
+NAS_MOUNT_OPTS="compress=zstd:3,noatime"
+# Optional: start a docker compose project after unlocking (leave STACK_DIR empty to skip)
+STACK_DIR=/opt/pi5-selfhosted-stack
+STACK_PROFILES="--profile core --profile media"
